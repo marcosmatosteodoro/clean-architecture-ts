@@ -28,26 +28,6 @@ export class ApiExpress implements Api {
   public start(port: number): void {
     this.app.listen(port, () => {
       console.log(`Server is running on port ${port}`);
-      this.listRoutes();
     });
-  }
-
-  private listRoutes(): void {
-    const router = (this.app as any)._router;
-    if (!router || !router.stack) {
-      console.log('Nenhuma rota registrada ainda');
-      return;
-    }
-
-    const routes = router.stack
-      .filter((layer: any) => layer.route)
-      .map((layer: any) => {
-        return {
-          path: layer.route?.path,
-          method: layer.route?.stack[0]?.method?.toUpperCase(),
-        };
-      });
-
-    console.log('Rotas registradas:', routes);
   }
 }
