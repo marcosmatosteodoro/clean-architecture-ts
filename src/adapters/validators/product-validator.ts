@@ -2,7 +2,6 @@ import { CreateProductDTO } from '@/adapters/dtos/create-product-dto';
 import { UpdateProductDTO } from '@/adapters/dtos/update-product-dto';
 
 export class ProductValidator {
-  // TODO: Criar um static validator para cada usecase e criar uma interface base
   static validateCreate(input: CreateProductDTO): string[] {
     const errors: string[] = [];
 
