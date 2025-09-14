@@ -12,6 +12,6 @@ node_modules/
 *.log
 logs/
 
-# OS
-/generated/prisma
-db/
+# prisma
+src/infra/prisma/db
+src/infra/prisma/migrations

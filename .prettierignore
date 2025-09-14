@@ -37,3 +37,7 @@ Thumbs.db
 
 # TypeScript
 *.tsbuildinfo
+
+# Prisma
+src/infra/prisma/db
+src/infra/prisma/migrations

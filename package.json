@@ -10,6 +10,7 @@
     "lint:fix": "eslint src/**/*.ts --fix",
     "format": "prettier --write \"src/**/*.{ts,js,json,tsx}\"",
     "format:check": "prettier --check \"src/**/*.{ts,js,json,tsx}\"",
+    "db:prisma:generate": "npx prisma migrate dev --name init --schema src/infra/prisma/schema.prisma",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
