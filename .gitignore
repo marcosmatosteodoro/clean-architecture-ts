@@ -1,0 +1,17 @@
+# Dependencies
+dist/
+build/
+node_modules/
+
+# Production
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# OS
+/generated/prisma
+db/
