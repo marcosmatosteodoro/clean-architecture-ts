@@ -12,5 +12,9 @@
   },
   "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
+  },
+  "i18n-ally.localesPaths": [
+    "src/infra/i18n",
+    "src/infra/i18n/locales"
+  ]
 }
