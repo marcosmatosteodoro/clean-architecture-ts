@@ -39,5 +39,5 @@ Thumbs.db
 *.tsbuildinfo
 
 # Prisma
-src/infra/prisma/db
-src/infra/prisma/migrations
+src/infra/database/prisma/db
+src/infra/database/prisma/migrations

@@ -8,8 +8,8 @@ export default [
     ignores: [
       'node_modules',
       'dist',
-      'src/infra/prisma/db',
-      'src/infra/prisma/migrations',
+      'src/infra/database/prisma/db',
+      'src/infra/database/prisma/migrations',
     ],
   },
   ...tseslint.configs.recommended,

@@ -1,5 +1,5 @@
 import { PrismaProductRepository } from '@/infra/repositories/product/prisma-product-repository';
-import { prisma } from '@/infra/prisma/client';
+import { prisma } from '@/infra/database/prisma/client';
 import { CreateProductUseCase } from '@/usecases/product/create-product-usecase';
 import { ListProductsUsecase } from '@/usecases/product/list-products-usecase';
 import { GetProductUseCase } from '@/usecases/product/get-product-usecase';
