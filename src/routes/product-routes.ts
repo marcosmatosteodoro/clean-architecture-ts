@@ -8,7 +8,7 @@ import { UpdateProductUsecase } from '@/usecases/product/update-product-usecase'
 import { DeleteProductUsecase } from '@/usecases/product/delete-product-usecase';
 import { ListProductsUsecase } from '@/usecases/product/list-products-usecase';
 
-const productRepository = new PrismaProductRepository(prisma);
+const productRepository = PrismaProductRepository.create(prisma);
 
 const createProductUseCase = CreateProductUseCase.create(productRepository);
 const getProductUseCase = GetProductUseCase.create(productRepository);
@@ -16,7 +16,7 @@ const updateProductUsecase = UpdateProductUsecase.create(productRepository);
 const deleteProductUsecase = DeleteProductUsecase.create(productRepository);
 const listProductsUsecase = ListProductsUsecase.create(productRepository);
 
-const productController = new ProductController(
+const productController = ProductController.create(
   createProductUseCase,
   getProductUseCase,
   updateProductUsecase,

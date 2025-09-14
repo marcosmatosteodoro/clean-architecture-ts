@@ -3,7 +3,11 @@ import { Product } from '@/entities/product';
 import { PrismaClient } from '@prisma/client';
 
 export class PrismaProductRepository implements ProductRepository {
-  constructor(private readonly prisma: PrismaClient) {}
+  private constructor(private readonly prisma: PrismaClient) {}
+
+  public static create(prisma: PrismaClient) {
+    return new PrismaProductRepository(prisma);
+  }
 
   async save(product: Product): Promise<void> {
     await this.prisma.product.create({

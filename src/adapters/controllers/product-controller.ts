@@ -10,13 +10,30 @@ import { DeleteProductUsecase } from '@/usecases/product/delete-product-usecase'
 import { ListProductsUsecase } from '@/usecases/product/list-products-usecase';
 
 export class ProductController {
-  constructor(
+  // TODO dividir em um controller para cada ação (CRUD)
+  private constructor(
     private readonly createProductUsecase: CreateProductUseCase,
     private readonly getProductUseCase: GetProductUseCase,
     private readonly updateProductUsecase: UpdateProductUsecase,
     private readonly deleteProductUsecase: DeleteProductUsecase,
     private readonly listProductsUsecase: ListProductsUsecase
   ) {}
+
+  static create(
+    createProductUsecase: CreateProductUseCase,
+    getProductUseCase: GetProductUseCase,
+    updateProductUsecase: UpdateProductUsecase,
+    deleteProductUsecase: DeleteProductUsecase,
+    listProductsUsecase: ListProductsUsecase
+  ) {
+    return new ProductController(
+      createProductUsecase,
+      getProductUseCase,
+      updateProductUsecase,
+      deleteProductUsecase,
+      listProductsUsecase
+    );
+  }
 
   async create(req: Request, res: Response) {
     const input: CreateProductDTO = req.body;
