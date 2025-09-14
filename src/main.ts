@@ -5,11 +5,11 @@ import { ListProductsUsecase } from '@/usecases/product/list-products-usecase';
 import { GetProductUseCase } from '@/usecases/product/get-product-usecase';
 import { DeleteProductUsecase } from '@/usecases/product/delete-product-usecase';
 import { UpdateProductUsecase } from '@/usecases/product/update-product-usecase';
-import { CreateProductExpressRoute } from '@/infra/api/express/routes/product/create-product-express-route';
-import { ListProductsExpressRoute } from '@/infra/api/express/routes/product/list-products-express-route';
-import { GetProductExpressRoute } from '@/infra/api/express/routes/product/get-product-express-route';
-import { UpdateProductExpressRoute } from '@/infra/api/express/routes/product/update-product-express-route';
-import { DeleteProductExpressRoute } from '@/infra/api/express/routes/product/delete-product-express-route';
+import { CreateProductExpressRoute } from '@/adapters/routes/product/create-product-express-route';
+import { ListProductsExpressRoute } from '@/adapters/routes/product/list-products-express-route';
+import { GetProductExpressRoute } from '@/adapters/routes/product/get-product-express-route';
+import { UpdateProductExpressRoute } from '@/adapters/routes/product/update-product-express-route';
+import { DeleteProductExpressRoute } from '@/adapters/routes/product/delete-product-express-route';
 import { ApiExpress } from '@/infra/api/express/api.express';
 
 function main() {

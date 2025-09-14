@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { HttpMethod, Route } from '@/infra/api/express/routes/routes';
+import { HttpMethod, Route } from '@/adapters/routes/routes';
 import { DeleteProductUsecase } from '@/usecases/product/delete-product-usecase';
 
 export class DeleteProductExpressRoute implements Route {

@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { HttpMethod, Route } from '@/infra/api/express/routes/routes';
+import { HttpMethod, Route } from '@/adapters/routes/routes';
 import { ListProductsUsecase } from '@/usecases/product/list-products-usecase';
 import { ListProductsResponseDTO } from '@/adapters/dtos/list-products-response-dto';
 

@@ -1,6 +1,6 @@
 import express, { Express } from 'express';
 import { Api } from '@/infra/api/api';
-import { Route } from '@/infra/api/express/routes/routes';
+import { Route } from '@/adapters/routes/routes';
 
 export class ApiExpress implements Api {
   private app: Express;

@@ -1,32 +1,38 @@
 import { Request, Response } from 'express';
-import { HttpMethod, Route } from '@/infra/api/express/routes/routes';
-import { GetProductUseCase } from '@/usecases/product/get-product-usecase';
+import { HttpMethod, Route } from '@/adapters/routes/routes';
+import { UpdateProductUsecase } from '@/usecases/product/update-product-usecase';
+import { UpdateProductDTO } from '@/adapters/dtos/update-product-dto';
 import { ProductResponseDTO } from '@/adapters/dtos/product-response-dto';
-import { IdRequestDto } from '@/shared/adapters/dtos/id-request';
 
-export class GetProductExpressRoute implements Route {
+export class UpdateProductExpressRoute implements Route {
   private constructor(
     private readonly path: string,
     private readonly method: HttpMethod,
-    private readonly getProductService: GetProductUseCase
+    private readonly updateProductService: UpdateProductUsecase
   ) {}
 
-  public static create(getProductService: GetProductUseCase) {
-    return new GetProductExpressRoute(
+  public static create(updateProductService: UpdateProductUsecase) {
+    return new UpdateProductExpressRoute(
       '/products/:id',
-      HttpMethod.GET,
-      getProductService
+      HttpMethod.PUT,
+      updateProductService
     );
   }
 
   public getHandler(): (request: Request, response: Response) => Promise<void> {
     return async (request: Request, response: Response): Promise<void> => {
       const { id } = request.params;
+      const { name, price, quantity } = request.body;
 
-      const input: IdRequestDto = { id };
+      const input: UpdateProductDTO = {
+        id,
+        name,
+        price,
+        quantity,
+      };
 
       const output: ProductResponseDTO | null =
-        await this.getProductService.execute(input);
+        await this.updateProductService.execute(input);
 
       if (!output) {
         response.status(404).json({ message: 'Product not found' }).send();
