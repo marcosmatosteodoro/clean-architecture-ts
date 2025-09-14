@@ -29,7 +29,10 @@ export class GetProductExpressRoute implements Route {
         await this.getProductService.execute(input);
 
       if (!output) {
-        response.status(404).json({ message: 'Product not found' }).send();
+        response
+          .status(404)
+          .json({ message: request.t('product_not_found') })
+          .send();
         return;
       }
 

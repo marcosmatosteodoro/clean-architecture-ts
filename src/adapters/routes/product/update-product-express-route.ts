@@ -35,7 +35,10 @@ export class UpdateProductExpressRoute implements Route {
         await this.updateProductService.execute(input);
 
       if (!output) {
-        response.status(404).json({ message: 'Product not found' }).send();
+        response
+          .status(404)
+          .json({ message: request.t('product.not_found') })
+          .send();
         return;
       }
 
