@@ -1,5 +1,5 @@
 import express, { Express } from 'express';
-import { Api } from '@/infra/api/api';
+import { Api } from '@/adapters/api/api';
 import { Route } from '@/adapters/routes/routes';
 
 export class ApiExpress implements Api {
