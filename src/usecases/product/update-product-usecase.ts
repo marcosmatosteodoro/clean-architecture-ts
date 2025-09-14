@@ -1,6 +1,6 @@
 import { ProductResponseDTO } from '@/adapters/dtos/product-response-dto';
 import { UpdateProductDTO } from '@/adapters/dtos/update-product-dto';
-import { ProductRepository } from '@/adapters/repositories/product-repository';
+import { ProductRepository } from '@/adapters/repositories/product/product-repository';
 import { Usecase } from '@/usecases/usecase';
 
 export class UpdateProductUsecase

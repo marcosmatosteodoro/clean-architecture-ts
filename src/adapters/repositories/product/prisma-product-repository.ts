@@ -1,4 +1,4 @@
-import { ProductRepository } from './product-repository';
+import { ProductRepository } from '@/adapters/repositories/product/product-repository';
 import { Product } from '@/entities/product';
 import { PrismaClient } from '@prisma/client';
 

@@ -1,4 +1,4 @@
-import { ProductRepository } from '@/adapters/repositories/product-repository';
+import { ProductRepository } from '@/adapters/repositories/product/product-repository';
 import { IdRequestDto } from '@/shared/adapters/dtos/id-request';
 import { Usecase } from '@/usecases/usecase';
 

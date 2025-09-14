@@ -1,5 +1,5 @@
 import { ListProductsResponseDTO } from '@/adapters/dtos/list-products-response-dto';
-import { ProductRepository } from '@/adapters/repositories/product-repository';
+import { ProductRepository } from '@/adapters/repositories/product/product-repository';
 import { Usecase } from '@/usecases/usecase';
 
 export class ListProductsUsecase

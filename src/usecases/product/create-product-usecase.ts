@@ -1,6 +1,6 @@
 import { CreateProductDTO } from '@/adapters/dtos/create-product-dto';
 import { ProductResponseDTO } from '@/adapters/dtos/product-response-dto';
-import { ProductRepository } from '@/adapters/repositories/product-repository';
+import { ProductRepository } from '@/adapters/repositories/product/product-repository';
 import { Product } from '@/entities/product';
 import { Usecase } from '@/usecases/usecase';
 
