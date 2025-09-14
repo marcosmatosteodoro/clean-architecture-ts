@@ -7,3 +7,5 @@ export interface ProductRepository {
   update(product: Product): Promise<void>;
   delete(id: string): Promise<void>;
 }
+
+// TODO Separar de alguma forma por repository e entity
